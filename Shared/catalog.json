@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:39:21Z",
+  "generatedAt": "2026-11-29T15:40:21Z",
   "models": [
     {
       "id": "iphone1-1",
@@ -1681,7 +1681,7 @@
           ]
         }
       ],
-      "about": "The iPhone 12 Pro and iPhone 12 Pro Max are smartphones developed and marketed by Apple. They are the flagship smartphones in the fourteenth generation of the iPhone, succeeding the iPhone 11 Pro and Pro Max, respectively. They were unveiled alongside the iPhone 12 and iPhone 12 Mini at an Apple Special Event at Apple Park in Cupertino, California, on October 13, 2020, with the iPhone 12 Pro being released on October 23, 2020, and the iPhone 12 Pro Max on November 13, 2020. They were discontinued on September 14, 2021, along with the iPhone XR, following the announcement of the iPhone 13 and iPhone 13 Pro.",
+      "about": "The iPhone 12 Pro and iPhone 12 Pro Max are smartphones developed and marketed by Apple. They are the flagship smartphones in the fourteenth generation of the iPhone, succeeding the iPhone 11 Pro and Pro Max, respectively. They were unveiled alongside the iPhone 12 and iPhone 12 Mini at an Apple Special Event at Apple Park in Cupertino, California, on October 13, 2020, with the iPhone 12 Pro being released on October 23, 2020, and the iPhone 12 Pro Max on November 13, 2020. Both models are the fifth generation of iPhone to not be released in September. They were discontinued on September 14, 2021, along with the iPhone XR, following the announcement of the iPhone 13 and iPhone 13 Pro.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_12_Pro"
     },
     {
