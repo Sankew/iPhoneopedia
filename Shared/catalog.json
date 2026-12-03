@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:55:47Z",
+  "generatedAt": "2026-12-03T07:43:47Z",
   "models": [
     {
       "id": "iphone1-1",
@@ -241,7 +241,7 @@
           ]
         }
       ],
-      "about": "The iPhone 4 is a smartphone that was developed and marketed by Apple. It is the fourth generation of the iPhone lineup, succeeding the iPhone 3GS and preceding the iPhone 4s. Following a number of leaks, the iPhone 4 was first unveiled on June 7, 2010, at Apple's Worldwide Developers Conference in San Francisco, and was released on June 24, 2010, in the United States, United Kingdom, France, Germany, and Japan.",
+      "about": "The iPhone 4 is a smartphone that was developed and marketed by Apple. It is the fourth generation of the iPhone lineup, succeeding the iPhone 3GS and preceding the iPhone 4s. Following a number of leaks, the iPhone 4 was first unveiled on June 7, 2010, at Apple's Worldwide Developers Conference in San Francisco, and was released on June 24, 2010, in the United States, United Kingdom, France, Germany, and Japan. The iPhone 4 is the fourth iPhone to be released outside September.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_4"
     },
     {
@@ -302,7 +302,7 @@
           ]
         }
       ],
-      "about": "The iPhone 4s is a smartphone that was developed and marketed by Apple. It is the fifth generation of the iPhone, succeeding the iPhone 4 and preceding the iPhone 5. It was announced on October 4, 2011, at Apple's Cupertino campus, and was the final Apple product announced in the lifetime of former Apple CEO and co-founder Steve Jobs, who died the following day. It is also the first Apple product to be introduced without Steve Jobs.",
+      "about": "The iPhone 4s is a smartphone that was developed and marketed by Apple. It is the fifth generation of the iPhone, succeeding the iPhone 4 and preceding the iPhone 5. It was announced on October 4, 2011, at Apple's Cupertino campus, and was the final Apple product announced in the lifetime of former Apple CEO and co-founder Steve Jobs, who died the following day. It is also the first Apple product to be introduced without Steve Jobs, and the fifth iPhone model to not be released in September.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_4s"
     },
     {
@@ -3104,7 +3104,7 @@
           ]
         }
       ],
-      "about": "The iPhone 17 is a smartphone developed and marketed by Apple that is part of the nineteenth generation of the iPhone. Succeeding the iPhone 16 series, the device was announced alongside the higher-priced, refreshed iPhone 17 Pro and 17 Pro Max and the iPhone Air during an Apple Event at Apple Park in Cupertino, California, on September 9, 2025.",
+      "about": "The iPhone 17 is a smartphone developed and marketed by Apple that is part of the nineteenth generation of the iPhone. Succeeding the iPhone 16, the device was announced alongside the higher-priced, refreshed iPhone 17 Pro and 17 Pro Max and the iPhone Air during an Apple Event at Apple Park in Cupertino, California, on September 9, 2025.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_17"
     },
     {
@@ -3334,7 +3334,7 @@
           ]
         }
       ],
-      "about": "The iPhone 17e is a smartphone developed and marketed by Apple as part of the iPhone product line. It was announced on March 2, 2026, and positioned as the entry-level model within the iPhone 17 lineup. At launch, like the iPhone 16e, it had a starting price of US$599, but with 256 GB of storage as opposed to 128 GB. It was later raised to US$699 on September 9, 2026.",
+      "about": "The iPhone 17e is a smartphone developed and marketed by Apple as part of the iPhone product line. It was announced on March 2, 2026, and positioned as the entry-level model within the iPhone 17 lineup. Pre-orders started on March 4, and when it launched on March 11, it had a starting price of US$599 like the iPhone 16e, but with 256 GB of storage as opposed to 128 GB. It was later raised to US$699 on September 9, 2026.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_17e"
     },
     {
