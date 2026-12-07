@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:46:38Z",
+  "generatedAt": "2026-12-07T19:51:32Z",
   "models": [
     {
       "id": "iphone1-1",
@@ -1620,7 +1620,7 @@
           ]
         }
       ],
-      "about": "The iPhone 12 and iPhone 12 Mini are smartphones that were developed and marketed by Apple. They are the fourteenth-generation iPhones, succeeding the iPhone 11. They were unveiled at a virtually held Apple Special Event at Apple Park in Cupertino, California, on October 13, 2020, alongside the \"premium flagship\" iPhone 12 Pro and iPhone 12 Pro Max and HomePod Mini. Pre-orders for the iPhone 12 started on October 16, 2020, and the phone was released in most countries on October 23, 2020, alongside the iPhone 12 Pro and fourth-generation iPad Air. Pre-orders for the iPhone 12 Mini began on November 6, 2020, and the phone was released on November 13, 2020, alongside the iPhone 12 Pro Max.",
+      "about": "The iPhone 12 and iPhone 12 Mini are smartphones that were developed and marketed by Apple. They are the fourteenth-generation iPhones, succeeding the iPhone 11. They were unveiled at a virtually held Apple Special Event at Apple Park in Cupertino, California, on October 13, 2020, alongside the \"premium flagship\" iPhone 12 Pro and iPhone 12 Pro Max and HomePod Mini. Pre-orders for the iPhone 12 started on October 16, 2020, and the phone was released in most countries on October 23, 2020, alongside the iPhone 12 Pro and fourth-generation iPad Air. Pre-orders for the iPhone 12 Mini began on November 6, 2020, and the phone was released on November 13, 2020, alongside the iPhone 12 Pro Max. Both the iPhone 12 and 12 mini are the tenth iPhones to have a release date outside September.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_12"
     },
     {
