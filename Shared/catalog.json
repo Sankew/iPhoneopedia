@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:51:32Z",
+  "generatedAt": "2026-12-08T18:43:03Z",
   "models": [
     {
       "id": "iphone1-1",
@@ -117,7 +117,7 @@
           ]
         }
       ],
-      "about": "The iPhone 3G is a 2nd generation smartphone developed and marketed by Apple in 2008. It is the second generation of iPhone, successor to the original iPhone, and was introduced on June 9, 2008, at WWDC 2008 which took place at the Moscone Center in San Francisco.",
+      "about": "The iPhone 3G is a smartphone developed and marketed by Apple in 2008. It is the second generation of the iPhone, successor to the original iPhone, and was introduced on June 9, 2008, at WWDC 2008, which took place at the Moscone Center in San Francisco.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_3G"
     },
     {
@@ -504,7 +504,7 @@
           ]
         }
       ],
-      "about": "The iPhone 5s is a smartphone that was developed and marketed by Apple. It is the seventh generation of the iPhone, succeeding the iPhone 5, and was unveiled in September 2013 alongside the iPhone 5c. It was the last iPhone to have Steve Jobs involved in its design.",
+      "about": "The iPhone 5s is a smartphone that was developed and marketed by Apple. It is the seventh generation of the iPhone, succeeding the iPhone 5, and was unveiled in September 2013 alongside the iPhone 5c. It was the last iPhone to have Steve Jobs involved in its design, though it was released after he died.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_5s"
     },
     {
@@ -1494,7 +1494,7 @@
           ]
         }
       ],
-      "about": "The iPhone 11 Pro and iPhone 11 Pro Max are smartphones developed and marketed by Apple. Serving as Apple's flagship models of the 13th generation of iPhones, they succeeded the iPhone XS and XS Max, respectively, upon their release. Apple CEO Tim Cook unveiled the devices alongside the standard model, the iPhone 11, on September 10, 2019, at the Steve Jobs Theater at Apple Park in Cupertino, California. Pre-orders began on September 13, 2019, and the phones went on sale on September 20. They were discontinued on October 13, 2020, following the announcement of the iPhone 12 and iPhone 12 Pro, making them the fifth iPhones to be discontinued in another month other than September.",
+      "about": "The iPhone 11 Pro and iPhone 11 Pro Max are smartphones developed and marketed by Apple. Serving as Apple's flagship models of the 13th generation of iPhones, they succeeded the iPhone XS and XS Max, respectively, upon their release. Apple CEO Tim Cook unveiled the devices alongside the standard model, the iPhone 11, on September 10, 2019, at the Steve Jobs Theater at Apple Park in Cupertino, California. Pre-orders began on September 13, 2019, and the phones went on sale on September 20. They were discontinued on October 13, 2020, following the announcement of the iPhone 12 and iPhone 12 Pro, making them the fifth iPhones to be fully discontinued outside September.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_11_Pro"
     },
     {
