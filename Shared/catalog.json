@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:43:03Z",
+  "generatedAt": "2026-12-10T23:00:55Z",
   "models": [
     {
       "id": "iphone1-1",
@@ -302,7 +302,7 @@
           ]
         }
       ],
-      "about": "The iPhone 4s is a smartphone that was developed and marketed by Apple. It is the fifth generation of the iPhone, succeeding the iPhone 4 and preceding the iPhone 5. It was announced on October 4, 2011, at Apple's Cupertino campus, and was the final Apple product announced in the lifetime of former Apple CEO and co-founder Steve Jobs, who died the following day. It is also the first Apple product to be introduced without Steve Jobs, and the fifth iPhone model to not be released in September.",
+      "about": "The iPhone 4s is a smartphone that was developed and marketed by Apple. It is the fifth generation of the iPhone, succeeding the iPhone 4 and preceding the iPhone 5. It was announced on October 4, 2011, at Apple's Cupertino campus, and was the final Apple product announced in the lifetime of former Apple CEO and co-founder Steve Jobs, who died the following day. It is also the first Apple product to be introduced without Steve Jobs and by Tim Cook, and the fifth iPhone to be released outside September.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_4s"
     },
     {
@@ -740,7 +740,7 @@
           ]
         }
       ],
-      "about": "The iPhone 6s and iPhone 6s Plus are smartphones that were designed, developed, and marketed by Apple. They are the ninth generation of the iPhone. They were announced on September 9, 2015, at the Bill Graham Civic Auditorium in San Francisco by Apple CEO Tim Cook, with pre-orders beginning September 12 and official release on September 25, 2015. They were succeeded by the iPhone 7 and iPhone 7 Plus on September 7, 2016, and were discontinued by Apple with the announcement of the iPhone XS, iPhone XS Max, and iPhone XR on September 12, 2018, but authorized resellers in certain countries, especially those located in Asia, continued selling them until 2019, mostly involving the 32 GB model.",
+      "about": "The iPhone 6s and iPhone 6s Plus are smartphones that were designed, developed, and marketed by Apple. They are part of the ninth generation of the iPhone, along with the iPhone SE. They were announced on September 9, 2015, at the Bill Graham Civic Auditorium in San Francisco by Apple CEO Tim Cook, with pre-orders beginning September 12 and official release on September 25, 2015. They were succeeded by the iPhone 7 and iPhone 7 Plus on September 7, 2016, and were discontinued by Apple with the announcement of the iPhone XS, iPhone XS Max, and iPhone XR on September 12, 2018, but authorized resellers in certain countries, especially those located in Asia, continued selling them until 2019, mostly involving the 32 GB model.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_6s"
     },
     {
