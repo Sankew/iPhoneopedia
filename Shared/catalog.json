@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:22:47Z",
+  "generatedAt": "2026-12-18T12:57:45Z",
   "models": [
     {
       "id": "iphone1-1",
@@ -3520,7 +3520,7 @@
           ]
         }
       ],
-      "about": "The iPhone Duo is the first foldable smartphone by Apple. The device was announced during an Apple event at Apple Park in Cupertino, California, on September 9, 2026, alongside the iPhone 18 Pro and iPhone 18 Pro Max, and was released on October 23, 2026.",
+      "about": "The iPhone Duo is the first foldable smartphone by Apple. The dual-display iPhone was announced during an Apple event at Apple Park in Cupertino, California, on September 9, 2026, alongside the iPhone 18 Pro and iPhone 18 Pro Max, and was released on October 23, 2026.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_Duo"
     }
   ]
