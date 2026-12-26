@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T14:16:54Z",
+  "generatedAt": "2026-12-26T13:23:42Z",
   "models": [
     {
       "id": "iphone1-1",
@@ -3218,7 +3218,7 @@
           ]
         }
       ],
-      "about": "The iPhone 17 Pro and iPhone 17 Pro Max are smartphones developed and marketed by Apple. Alongside the iPhone 17 and iPhone Air, they form the nineteenth generation of the iPhone, succeeding the iPhone 16 Pro and iPhone 16 Pro Max. The models were unveiled during the Apple Event at Apple Park in Cupertino, California, on September 9, 2025, and released on September 19, 2025. They were discontinued on September 9, 2026, following the announcement of the iPhone 18 Pro and iPhone 18 Pro Max.",
+      "about": "The iPhone 17 Pro and iPhone 17 Pro Max are smartphones developed and marketed by Apple. Alongside the iPhone 17 and iPhone Air, they form the nineteenth generation of the iPhone, succeeding the iPhone 16 Pro and iPhone 16 Pro Max. The models were unveiled during the Apple Event at Apple Park in Cupertino, California, on September 9, 2025, and released on September 19, 2025. They were discontinued on September 9, 2026, following the announcements of the iPhone 18 Pro, iPhone 18 Pro Max, and the iPhone Duo.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_17_Pro"
     },
     {
