@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T13:23:42Z",
+  "generatedAt": "2026-12-30T14:30:02Z",
   "models": [
     {
       "id": "iphone1-1",
@@ -3104,7 +3104,7 @@
           ]
         }
       ],
-      "about": "The iPhone 17 is a smartphone developed and marketed by Apple that is part of the nineteenth generation of the iPhone. Succeeding the iPhone 16, the device was announced alongside the higher-priced, refreshed iPhone 17 Pro and 17 Pro Max and the iPhone Air during an Apple Event at Apple Park in Cupertino, California, on September 9, 2025.",
+      "about": "The iPhone 17 is a smartphone developed and marketed by Apple that is part of the nineteenth generation of the iPhone. Succeeding the iPhone 16, the device was announced alongside the higher-priced, refreshed iPhone 17 Pro and 17 Pro Max and the iPhone Air during an Apple Event at Apple Park in Cupertino, California, on September 9, 2025. The device was released on September 19, 2025.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_17"
     },
     {
@@ -3334,7 +3334,7 @@
           ]
         }
       ],
-      "about": "The iPhone 17e is a smartphone developed and marketed by Apple as part of the iPhone product line. It was announced on March 2, 2026, and positioned as the entry-level model within the iPhone 17 lineup. Pre-orders started on March 4, and when it launched on March 11, it had a starting price of US$599 like the iPhone 16e, but with 256 GB of storage as opposed to 128 GB. It was later raised to US$699 on September 9, 2026.",
+      "about": "The iPhone 17e is a smartphone developed and marketed by Apple as part of the iPhone product line. Succeeding the iPhone 16e, it forms the nineteenth generation of the iPhone alongside the iPhone 17, iPhone Air, iPhone 17 Pro, and the iPhone 17 Pro Max. It was announced on March 2, 2026, and is positioned as the entry-level model within the iPhone 17 lineup. The device was released on March 11, 2026.",
       "aboutSource": "https://en.wikipedia.org/wiki/IPhone_17e"
     },
     {
